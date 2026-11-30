@@ -1,0 +1,52 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Uploaded PDF documents
+uploads/
+
+# Generated FAISS index files
+*.index
+*.faiss
+
+# Generated metadata files
+uploads/**/*.json
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Allow safe environment template
+!.env.example
+
+# Legacy generated FAISS files
+/faiss_index.bin
+/chunk_metadata.json
+
+# Local backup files
+/backups/
+
+# Local testing documents
+/documents/
+
+# Local environment and test files
+.streamlit/secrets.toml
